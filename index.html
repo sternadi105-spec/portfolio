@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport"><title>Adi Stern | Behavioral &amp; Applied Research</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8f7f3;color:#21332f;font:17px/1.65 system-ui,sans-serif}main,nav,footer{max-width:1080px;margin:auto;padding:28px}nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px;border-bottom:1px solid #d5dcd5}a{color:#286653;text-underline-offset:4px}nav a{margin-right:16px}header{padding:65px 0 45px}h1,h2,h3{line-height:1.15}h1{font:clamp(40px,7vw,76px)/1.05 Georgia,serif;max-width:850px;margin:15px 0 24px}h2{font:36px Georgia,serif}h3{font-size:23px}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#486c5d;font-weight:700}.lead{max-width:760px;font-size:21px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.tile,article{background:white;border:1px solid #dce1d9;border-radius:12px;padding:25px}.tile{display:block;text-decoration:none;color:inherit}.tile:hover{border-color:#286653}.num{font:48px Georgia,serif;color:#286653}.tag{font-size:13px;color:#486c5d}article{margin:24px 0;scroll-margin-top:20px}article p{max-width:850px}article h4{margin-bottom:0;color:#286653}article h4+p{margin-top:5px}.strip{display:flex;flex-wrap:wrap;gap:10px}.strip span{background:#e9efe8;padding:7px 12px;border-radius:5px;font-size:14px}section{margin:45px 0}footer{border-top:1px solid #d5dcd5;font-size:14px}@media print{nav{display:none}article{break-before:page}body{background:white}header{padding:10px 0}.tile{padding:12px}main{padding:0}}.affiliation{font-size:14px;font-weight:650;color:#486c5d;margin:8px 0 20px}.tile .affiliation{margin:0 0 8px}.evidence{background:#f4f7f2;border:1px solid #dce1d9;border-radius:10px;padding:20px;margin:24px 0}.evidence h3{margin:0 0 8px;font-size:19px}.barrow{display:grid;grid-template-columns:minmax(105px,1fr) 2fr 42px;align-items:center;gap:10px;margin:10px 0;font-size:14px}.track{background:#e1e8df;height:17px;border-radius:3px;overflow:hidden}.fill{height:100%;background:#387761;border-radius:3px}.axis{font-size:12px;color:#486c5d}.metrics{display:flex;flex-wrap:wrap;gap:24px}.metrics strong{display:block;font:32px Georgia,serif;color:#286653}.metrics div{font-size:13px}.evidence p{font-size:13px;color:#486c5d;margin-bottom:0}.design .fill{background:#778b9b}
+#additional h2{font-size:28px}.secondary-intro{font-size:15px;color:#486c5d}.secondary-project{border-top:1px solid #bfcfc5;padding:16px 4px;font-size:15px}.secondary-project h3{font-size:19px;margin:0 0 8px}.secondary-project .affiliation{font-size:12px;margin-bottom:10px}.secondary-project details{margin-top:12px}.secondary-project summary{cursor:pointer;color:#286653;font-weight:600}.secondary-project .evidence{padding:12px}.secondary-project .barrow{grid-template-columns:minmax(80px,1fr) 1fr 30px;font-size:12px}.secondary-project .metrics strong{font-size:23px}@media(max-width:600px){.secondary-grid{grid-template-columns:1fr}}
+:root{color-scheme:light}
+body{background:#f8f7f3}
+nav,main,footer{padding-inline:clamp(16px,4vw,40px)}
+nav a{display:inline-block;margin-block:4px}
+header{padding-block:clamp(40px,8vw,86px) 24px}
+.lead{font-size:clamp(18px,2.5vw,21px)}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.tile{display:flex;flex-direction:column;gap:8px;border-top:3px solid #387761}
+.tile h3,.tile p,.tile .affiliation{margin:0}
+.tile-action{color:#286653;text-decoration:underline;text-underline-offset:4px;margin-top:auto;padding-top:8px;font-size:14px}
+.tile:hover,.tile:focus-visible{background:#f1f6ef}
+article{padding:clamp(16px,4vw,38px)}
+article>h3{font-size:18px;margin-bottom:4px}
+article>h3+p{margin-top:0}
+figure{margin-inline:0}
+table{width:100%;border-collapse:collapse;font-size:clamp(13px,2vw,15px);margin-top:12px}
+th,td{text-align:left;padding:10px 8px;vertical-align:top;border-bottom:1px solid #cdd9cd}
+dd{margin:0 0 12px}
+dt{font-weight:650}
+a:focus-visible,summary:focus-visible{outline:3px solid #286653;outline-offset:4px}
+.skip{position:absolute;left:12px;top:12px;transform:translateY(-200%);background:white;padding:8px;z-index:1}
+.skip:focus{transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.feature-link{display:inline-block;font-weight:650;padding:4px 0}
+.case-strip,.routing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+.case-strip>div,.routing>div{min-width:0;padding:13px 15px;border:1px solid #d5e0d6;border-radius:8px;background:#f4f7f2}
+.case-strip dt,.routing dt{color:#234d3e;margin-bottom:5px}
+.case-strip dd,.routing dd{margin:0}
+.routing{grid-template-columns:repeat(2,minmax(0,1fr))}
+.evidence th,.evidence td{overflow-wrap:anywhere}
+@media(max-width:600px){.case-strip,.routing{grid-template-columns:1fr}.evidence{padding:12px}.evidence th,.evidence td{padding:7px 5px}.barrow{grid-template-columns:minmax(72px,1fr) minmax(30px,1.4fr) 32px;gap:6px;font-size:12px}.secondary-project .barrow{grid-template-columns:minmax(70px,1fr) minmax(24px,1fr) 26px;gap:5px}.metrics{gap:12px}}
+</style><meta name="description" content="Selected work in behavioral and applied research by Adi Stern."></head><body><a class="skip" href="#main">Skip to content</a><nav aria-label="Main navigation"><strong>ADI STERN</strong><div><a href="#work">Work</a><a href="#about">About</a><a href="#toolkit">Toolkit</a><a href="https://www.linkedin.com/in/adi-stern-/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></div></nav><main id="main"><header><div class="eyebrow">Behavioral science · Applied research · Data science</div><h1>Behavioral &amp; applied research</h1><p class="lead">I study how people make decisions, experience services and interpret information. My work spans needs assessments, digital health research and behavioral experiments.</p><a class="feature-link" href="#graduate">Featured case: Graduate student onboarding ↓</a></header><section id="work"><h2>Selected research</h2><div class="grid"><a class="tile" href="#graduate"><h3>Understanding the graduate student experience</h3><div class="affiliation">Ben-Gurion University | Student Union | Graduate Community Initiative</div><p>From a needs assessment to a draft guide showing graduate students where to turn.</p><span class="tag">Survey · Qualitative themes · Applied research</span><span class="tile-action">Read case study →</span></a><a class="tile" href="#health"><h3>Exploring unmet needs in digital health</h3><div class="affiliation">NEARA Health | Behavior Expert | MA industry practicum</div><p>Behavioral research in an early-stage health technology setting.</p><span class="tag">Market mapping · Research planning</span><span class="tile-action">Read case study →</span></a><a class="tile" href="#thesis"><h3>Social norms, stereotypes and memory</h3><div class="affiliation">Ben-Gurion University | MA Social Psychology, Data Science specialization | Thesis</div><p>Designing a controlled behavioral experiment.</p><span class="tag">Experimental design · Ongoing research</span><span class="tile-action">Read case study →</span></a></div></section>
+<article id="graduate"><div class="eyebrow">Applied organizational research</div><h2>Understanding the graduate student experience</h2><div class="affiliation">Ben-Gurion University | Student Union | Graduate Community Initiative</div><dl class="case-strip" aria-label="Case study at a glance">
+<div><dt>Research question</dt><dd>Where do graduate students get stuck when looking for information or support?</dd></div>
+<div><dt>My contribution</dt><dd>I coordinated the needs assessment, synthesized open-ended survey feedback, and drafted onboarding guidance on where to ask for help.</dd></div>
+<div><dt>What came out of it</dt><dd>A draft “Where to Go First” guide that distinguishes university responsibilities from the support the Student Union can offer.</dd></div>
+</dl>
+<h3>What the research surfaced</h3>
+<p>The survey gathered <strong>212 responses</strong>. The qualitative synthesis identified a need for support tailored to graduate students, including help navigating funding, registration and research resources, along with opportunities to connect across departments.</p>
+<figure class="evidence">
+<figcaption><strong>Research artifact · From student feedback to service questions</strong></figcaption>
+<table>
+<thead><tr><th scope="col">Documented theme</th><th scope="col">Question for service planning</th></tr></thead>
+<tbody>
+<tr><th scope="row">Funding navigation</th><td>Where can students find relevant scholarships, conference funding and guidance on eligibility?</td></tr>
+<tr><th scope="row">Access to information</th><td>What information do new graduate students need in one place to navigate registration and existing services?</td></tr>
+<tr><th scope="row">Community and belonging</th><td>How can cross-department activities accommodate students who commute or have limited time on campus?</td></tr>
+<tr><th scope="row">Career and research support</th><td>Where would career guidance, writing support or workshops on research tools address a gap?</td></tr>
+</tbody>
+</table>
+<p>Selected themes paraphrased from the survey synthesis, presented without respondent quotations or frequency estimates. The planning questions are a portfolio interpretation of the themes.</p>
+</figure>
+<figure class="evidence" id="graduate-guide">
+<figcaption><strong>Draft work sample · Where to go first</strong></figcaption>
+<dl class="routing">
+<div><dt>“Who can help with course registration or program requirements?”</dt><dd>Start with the department office.</dd></div>
+<div><dt>“I have a question about an academic right or a problem I couldn’t resolve.”</dt><dd>The Student Union’s academic affairs team can help clarify options and next steps.</dd></div>
+</dl>
+<p>Two examples adapted from the draft onboarding guide. They illustrate the proposed routing approach; publication, use, and impact are not reported here.</p>
+</figure>
+</article>
+<article id="health"><div class="eyebrow">Digital health · Graduate practicum</div><h2>Exploring unmet needs in digital health</h2><div class="affiliation">NEARA Health | Behavior Expert | MA industry practicum</div><h3>Research question</h3>
+<p>Where do people living with chronic health conditions look for help as they manage symptoms alongside routine medical care?</p>
+<h3>My contribution</h3>
+<p>I conducted background research, mapped existing patient-support pathways and service models, and helped frame questions for follow-up research.</p>
+<h3>Research approach and output</h3>
+<p>I reviewed published research and publicly available descriptions of support services. I used that work to frame questions for follow-up research into gaps in support.</p>
+<p class="tag">Public summary. Internal materials, findings and plans are not included.</p>
+</article>
+<article id="thesis"><div class="eyebrow">MA thesis · In progress</div><h2>Social norms, stereotypes and memory</h2><div class="affiliation">Ben-Gurion University | MA Social Psychology, Data Science specialization | Thesis</div><h3>Research question</h3>
+<p>How do social norms and gender stereotypes shape memory for information and its source?</p>
+<h3>My contribution</h3>
+<p>I designed and programmed a behavioral experiment in Qualtrics and JavaScript, and drafted the analysis and preregistration plan.</p>
+<h3>Design decision</h3>
+<p>The design measures recognition of the information separately from memory for its source. This distinguishes remembering what was presented from remembering who it was associated with.</p>
+<p class="tag">Study in progress. Research materials and results are not included.</p>
+</article><section id="additional"><h2>Academic research foundations</h2><div class="grid secondary-grid"><div class="secondary-project" id="pilot"><h3>Prosocial decisions in a social context</h3><div class="affiliation">Ben-Gurion University | MA-level academic research · Pilot</div><p>A 2 × 2 behavioral experiment examining contextual framing, decision visibility and donation behavior. My work included experimental research, analysis of variance and measurement reliability.</p><p><strong>56</strong> participants in the final analytical sample (102 started). Mean donation: NIS 10.86 (SD = 6.24).</p><details><summary>View pilot data and methodological notes</summary><div class="evidence"><h3>Participant flow</h3><div class="axis">Scale: 0 to 102</div><div class="barrow"><span>Started</span><div class="track" aria-hidden="true"><div class="fill" style="width:100.000%"></div></div><strong>102</strong></div><div class="barrow"><span>Included</span><div class="track" aria-hidden="true"><div class="fill" style="width:54.902%"></div></div><strong>56</strong></div><div class="barrow"><span>Excluded</span><div class="track" aria-hidden="true"><div class="fill" style="width:45.098%"></div></div><strong>46</strong></div><p>Recorded pilot sample counts. 54.9% of starters were included in the final analysis.</p></div><div class="evidence"><h3>Final sample by experimental condition</h3><div class="axis">Scale: 0 to 20</div><div class="barrow"><span>War / Public</span><div class="track" aria-hidden="true"><div class="fill" style="width:60.000%"></div></div><strong>12</strong></div><div class="barrow"><span>War / Private</span><div class="track" aria-hidden="true"><div class="fill" style="width:95.000%"></div></div><strong>19</strong></div><div class="barrow"><span>Routine / Public</span><div class="track" aria-hidden="true"><div class="fill" style="width:80.000%"></div></div><strong>16</strong></div><div class="barrow"><span>Routine / Private</span><div class="track" aria-hidden="true"><div class="fill" style="width:45.000%"></div></div><strong>9</strong></div><p>Final analytical sample: N = 56. Bars show participant counts, not donation effects.</p></div><div class="evidence"><h3>Descriptive results</h3><div class="metrics"><div><strong>10.86 NIS</strong>Mean donation (SD = 6.24)</div><div><strong>27.8</strong>Mean age (SD = 7.8)</div><div><strong>.86</strong>STAI-6 Cronbach’s alpha</div><div><strong>.71</strong>Collective self-esteem alpha</div></div><p>Donation range permitted by the task: 0–20 NIS. No condition-level donation means or inferential effects are available here.</p></div><p>Participant attrition and the timing of mediator measurement limit interpretation. Descriptive data are not evidence of condition effects.</p></details></div><div class="secondary-project" id="ruppin">
+<h3>Undergraduate seminar research</h3>
+<div class="affiliation">Ruppin Academic Center | BA Psychology, Sociology and Anthropology | 2021–2024</div>
+<p>I co-authored two studies using survey analysis and in-depth interviews.</p>
+<details open>
+<summary>Quantitative study · Dietary motivation and environmental behavior</summary>
+<p><strong>Research question.</strong> Among vegetarians and vegans, how do reasons for choosing their diet relate to self-reported environmental behavior? Does environmental motivation explain variation beyond demographics and the Theory of Planned Behavior?</p>
+<p><strong>Method.</strong> A cross-sectional online survey gathered 192 responses from people who identified as vegetarian or vegan. The study used Pearson correlations (n = 108) and hierarchical multiple regression (n = 90). The regression accounted for demographics, attitudes, perceived social norms and perceived behavioral control.</p>
+<figure class="evidence">
+<figcaption><strong>Dietary motives and environmental behavior</strong></figcaption>
+<div class="axis">Pearson correlations · bar scale from 0 to 1 · n = 108</div>
+<div class="barrow"><span>Environmental</span><div class="track" aria-hidden="true"><div class="fill" style="width:52%"></div></div><strong>.52</strong></div>
+<div class="barrow"><span>Health</span><div class="track" aria-hidden="true"><div class="fill" style="width:18%"></div></div><strong>.18</strong></div>
+<div class="barrow"><span>Ethical</span><div class="track" aria-hidden="true"><div class="fill" style="width:17%"></div></div><strong>.17</strong></div>
+<div class="barrow"><span>Disgust</span><div class="track" aria-hidden="true"><div class="fill" style="width:17%"></div></div><strong>.17</strong></div>
+<p>Coefficients from Table 2 of the seminar paper.</p>
+</figure>
+<p><strong>Finding.</strong> Environmental motivation showed the strongest observed association and added about three percentage points of explained variance in the regression model. The convenience sample and self-report measures limit generalizability. The cross-sectional design supports an interpretation in terms of association.</p>
+</details>
+<details open>
+<summary>Qualitative study · Access to public and private healthcare in Israel</summary>
+<p><strong>Research question.</strong> How do healthcare professionals describe differences in access and perceived quality across public and private services in Israel?</p>
+<p><strong>Method.</strong> The study used nine in-depth interviews, averaging about 45 minutes, and synthesized the accounts into four themes. The analysis drew on moral economy to examine the tension between equitable access and the ability to pay.</p>
+<p><strong>Findings.</strong> Participants described shorter waits and more scheduling flexibility in private care. They connected perceived quality to resources such as consultation time. The analysis also surfaced affordability barriers and concerns about future pressure on public services.</p>
+<p><strong>Scope.</strong> Most interviewees worked in the public sector. The themes reflect practitioner perspectives on access and quality. They point to distinct questions about appointment availability, affordability and time with clinicians for future patient research.</p>
+</details>
+</div></div></section>
+
+<section id="about"><div class="eyebrow">About</div><h2>Research with an applied mindset</h2><p>I am completing an MA in Social Psychology with a focus on Data Science at Ben-Gurion University. I hold a BA in Psychology, Sociology and Anthropology from Ruppin Academic Center, where I participated in the Alonim excellence program.</p><p>My background combines behavioral research, project coordination, teaching and community management. I am interested in research that helps teams understand people, clarify decisions and develop practical responses to complex problems.</p></section><section id="toolkit"><div class="eyebrow">Capabilities</div><h2>Research toolkit</h2><div class="grid"><div><h3>Research methods</h3><p>Surveys, experimental design, qualitative research, needs assessment, literature review, thematic synthesis.</p></div><div><h3>Data &amp; technology</h3><p>R, SPSS, SQL, Power BI, Excel, Qualtrics, JavaScript, Quarto and GitHub.</p></div><div><h3>Applied collaboration</h3><p>Project coordination, research communication, teaching, community management and monday.com dashboards.</p></div></div></section></main><footer>Adi Stern · Behavioral &amp; Applied Research · <a href="https://www.linkedin.com/in/adi-stern-/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><p>Pilot figures come from retained project summaries. The graduate survey themes come from the original qualitative synthesis. The thesis summary describes ongoing work.</p></footer></body></html>
